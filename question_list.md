@@ -322,3 +322,7 @@
 - crs ssr 차이 및 장단
 - typescript 장점
 - Interface와 type 차이
+
+   ## I 기업 
+- styled emotion, scss 차이
+- 프로세스와 스레드
