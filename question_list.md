@@ -326,3 +326,8 @@
    ## I 기업 
 - styled emotion, scss 차이
 - 프로세스와 스레드
+
+   ## I 기업 
+- styled emotion, scss 차이 , 그외 스타일링 방식 아는지
+- lcg tti 비슷한거 아는지
+- 테스트할때 뭐에 더 집중하는지
